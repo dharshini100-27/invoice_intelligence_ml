@@ -15,7 +15,7 @@
 ---
 
 <h2><a class="anchor" id="project-overview"></a>📌 Project Overview</h2>
-
+![App Dashboard](images/dashboard.png)
 This project implements an **end-to-end machine learning system** designed to support finance teams by:
 
 1. **Predicting expected freight cost** for vendor invoices.
