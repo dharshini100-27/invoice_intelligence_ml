@@ -16,6 +16,9 @@
 
 <h2><a class="anchor" id="project-overview"></a>📌 Project Overview</h2>
 
+## Application Preview
+
+![Dashboard Overview](images/dashboard.png)
 
 This project implements an **end-to-end machine learning system** designed to support finance teams by:
 
