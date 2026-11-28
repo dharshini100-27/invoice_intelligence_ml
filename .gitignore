@@ -1,0 +1,22 @@
+# Database files (excludes your 403 MB inventory.db)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python virtual environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables / API keys
+.env
+
+# OS & VS Code local files
+.DS_Store
+Thumbs.db
